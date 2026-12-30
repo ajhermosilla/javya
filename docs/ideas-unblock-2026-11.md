@@ -54,6 +54,11 @@ Today `Song` stores **both** `lyrics` and `chordpro_chart`, so the same content 
   in git or a shared drive. The SongBook Pro migration already produces ChordPro ZIPs.
 - Keep the per-song reference video (`url` field). For ICER, every song in the monthly PDF links to a
   specific YouTube video, so link verification (oEmbed) could be automated.
+- **Real case (ICER, Dec 2026):** "Celebrad a Cristo" had wrong lyrics in the slides operator's
+  PowerPoint base. The team fixed them live during services, but the fix never went back to that
+  base, nor to SongBook Pro or the 2024 songbook. Every service starts again from a wrong copy. One
+  canonical song in Javya, with slides and charts generated from it, removes that drift: a correction
+  made once reaches every output.
 - Import song **usage history** from the existing statistics sheet ("Estadística de Canciones desde
   Mar-25": date, song, version, key, type fast/slow). That bootstraps the "Song usage stats" feature
   (v0.9) with 1.5 years of real data.
